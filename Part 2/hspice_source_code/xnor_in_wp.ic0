@@ -1,0 +1,24 @@
+* "simulator" "HSPICE" 
+* "version" "P-2019.06-SP2-1 linux64"
+* "format" "HSP"
+* "rundate" "19:04:39 11/28/2026 "
+* "netlist" "xnor_in_wp.sp "
+* "runtitle" ".global vdd!"
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ bl = 2.480e-01       
++ blb = 5.622e-07       
++ q = 9.000e-01       
++ qb = 5.622e-07       
++ re = 0.000e+00       
++ vdd! = 9.000e-01       
++ wl = 0.000e+00       
++ xl = 9.000e-01       
++ xn = 0.000e+00       
++ xp = 0.000e+00       
++ xi0.vdd! = 9.000e-01       
+***   END: Saved Operating Point ***                     
