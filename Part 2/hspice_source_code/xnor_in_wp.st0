@@ -2,8 +2,8 @@
 Input File: xnor_in_wp.sp
 lic:
 lic: FLEXlm: SDK_12.3
-lic: USER:   ykim131_588fa26      HOSTNAME: hunmin.ece.iit.edu
-lic: HOSTID: "ac1f6b419bee"       PID:      13218
+lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu
+lic: HOSTID: "b02628f73878"       PID:      146007
 lic: Using FLEXlm license file:
 lic: 27000@heinlein.ece.iit.edu
 lic: Checkout 1 hspice
@@ -11,7 +11,7 @@ lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
 lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
 lic:
 
- init: begin read circuit files, cpu clock= 6.00E-02
+ init: begin read circuit files, cpu clock= 7.06E-02
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ad
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/behave
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/bjt
@@ -30,27 +30,27 @@ lic:
        option parhier = local
        option psf =     2.00
        option post
- init: end read circuit files, cpu clock= 6.35E-02 peak memory=     342 mb
- init: begin check errors, cpu clock= 6.35E-02
- init: end check errors, cpu clock= 6.88E-02 peak memory=     342 mb
- init: begin setup matrix, pivot=     0 cpu clock= 6.88E-02
-       establish matrix -- done, cpu clock= 6.90E-02 peak memory=     342 mb
-       re-order matrix -- done, cpu clock= 6.91E-02 peak memory=     343 mb
- init: end setup matrix, cpu clock= 6.95E-02 peak memory=     343 mb
- dcop: begin dcop, cpu clock= 6.98E-02
- dcop: end dcop, cpu clock= 7.07E-02 peak memory=     343 mb tot_iter=      11
+ init: end read circuit files, cpu clock= 7.60E-02 peak memory=     342 mb
+ init: begin check errors, cpu clock= 7.60E-02
+ init: end check errors, cpu clock= 8.43E-02 peak memory=     342 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 8.43E-02
+       establish matrix -- done, cpu clock= 8.46E-02 peak memory=     343 mb
+       re-order matrix -- done, cpu clock= 8.48E-02 peak memory=     343 mb
+ init: end setup matrix, cpu clock= 8.55E-02 peak memory=     343 mb
+ dcop: begin dcop, cpu clock= 8.60E-02
+ dcop: end dcop, cpu clock= 8.76E-02 peak memory=     343 mb tot_iter=      11
  output: xnor_in_wp.mt0
- sweep: tran tran0    begin, stop_t=  1.00E-09 #sweeps=1001 cpu clock= 7.09E-02
- tran: time= 1.1959E-10 tot_iter=      23 conv_iter=      10 cpu clock= 7.18E-02
- tran: time= 2.1959E-10 tot_iter=      27 conv_iter=      12 cpu clock= 7.19E-02
- tran: time= 3.1959E-10 tot_iter=      31 conv_iter=      14 cpu clock= 7.21E-02
- tran: time= 4.1959E-10 tot_iter=      35 conv_iter=      16 cpu clock= 7.22E-02
- tran: time= 5.0100E-10 tot_iter=      39 conv_iter=      18 cpu clock= 7.24E-02
- tran: time= 6.3696E-10 tot_iter=      70 conv_iter=      32 cpu clock= 7.29E-02
- tran: time= 7.3696E-10 tot_iter=      74 conv_iter=      34 cpu clock= 7.30E-02
- tran: time= 8.3696E-10 tot_iter=      78 conv_iter=      36 cpu clock= 7.31E-02
- tran: time= 9.3696E-10 tot_iter=      82 conv_iter=      38 cpu clock= 7.32E-02
- tran: time= 1.0000E-09 tot_iter=      86 conv_iter=      40 cpu clock= 7.33E-02
- sweep: tran tran0    end, cpu clock= 7.33E-02 peak memory=     343 mb
+ sweep: tran tran0    begin, stop_t=  1.00E-06 #sweeps=**** cpu clock= 8.80E-02
+ tran: time= 1.0000E-07 tot_iter=    6651 conv_iter=    2979 cpu clock= 2.27E-01
+ tran: time= 2.0000E-07 tot_iter=   13298 conv_iter=    5947 cpu clock= 3.14E-01
+ tran: time= 3.0000E-07 tot_iter=   19944 conv_iter=    8922 cpu clock= 3.87E-01
+ tran: time= 4.0000E-07 tot_iter=   26554 conv_iter=   11881 cpu clock= 4.57E-01
+ tran: time= 5.0000E-07 tot_iter=   33239 conv_iter=   14872 cpu clock= 5.29E-01
+ tran: time= 6.0000E-07 tot_iter=   40025 conv_iter=   17895 cpu clock= 6.03E-01
+ tran: time= 7.0000E-07 tot_iter=   46728 conv_iter=   20893 cpu clock= 6.74E-01
+ tran: time= 8.0000E-07 tot_iter=   53420 conv_iter=   23883 cpu clock= 7.45E-01
+ tran: time= 9.0000E-07 tot_iter=   60139 conv_iter=   26886 cpu clock= 8.17E-01
+ tran: time= 1.0000E-06 tot_iter=   66614 conv_iter=   29798 cpu clock= 8.84E-01
+ sweep: tran tran0    end, cpu clock= 8.84E-01 peak memory=     338 mb
 >info:         ***** hspice job concluded
  lic: Release hspice token(s)
