@@ -1,5 +1,5 @@
 .GLOBAL vdd!
-.TRAN 1e-12 5e-9 START=0.0
+.TRAN 1e-12 1e-9 START=0.0
 .TEMP 25.0
 .OPTION
 +    ARTIST=2
@@ -66,6 +66,9 @@ v4 re 0 PULSE 0 .70 0 0 0 500e-12 1e-9
 
 ** Measuring the Power ** 
 .measure power avg p(v0)
+.measure tran v_init FIND v(xl) AT=0
+.measure tran v_end FIND v(xl) AT=1e-9
+.measure tran dly TRIG AT=0 TARG v(xl) VAL='0.5*(v_init+v_end)' CROSS=1
 
 .END
 
