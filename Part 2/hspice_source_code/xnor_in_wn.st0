@@ -3,7 +3,7 @@ Input File: xnor_in_wn.sp
 lic:
 lic: FLEXlm: SDK_12.3
 lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu
-lic: HOSTID: "b02628f73878"       PID:      145971
+lic: HOSTID: "b02628f73878"       PID:      184826
 lic: Using FLEXlm license file:
 lic: 27000@heinlein.ece.iit.edu
 lic: Checkout 1 hspice
@@ -11,7 +11,7 @@ lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
 lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
 lic:
 
- init: begin read circuit files, cpu clock= 7.40E-02
+ init: begin read circuit files, cpu clock= 8.64E-02
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ad
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/behave
        option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/bjt
@@ -30,27 +30,27 @@ lic:
        option parhier = local
        option psf =     2.00
        option post
- init: end read circuit files, cpu clock= 7.94E-02 peak memory=     342 mb
- init: begin check errors, cpu clock= 7.94E-02
- init: end check errors, cpu clock= 8.76E-02 peak memory=     342 mb
- init: begin setup matrix, pivot=     0 cpu clock= 8.76E-02
-       establish matrix -- done, cpu clock= 8.78E-02 peak memory=     343 mb
-       re-order matrix -- done, cpu clock= 8.81E-02 peak memory=     343 mb
- init: end setup matrix, cpu clock= 8.88E-02 peak memory=     343 mb
- dcop: begin dcop, cpu clock= 8.92E-02
- dcop: end dcop, cpu clock= 9.08E-02 peak memory=     343 mb tot_iter=      11
+ init: end read circuit files, cpu clock= 9.22E-02 peak memory=     342 mb
+ init: begin check errors, cpu clock= 9.22E-02
+ init: end check errors, cpu clock= 1.01E-01 peak memory=     342 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 1.01E-01
+       establish matrix -- done, cpu clock= 1.01E-01 peak memory=     343 mb
+       re-order matrix -- done, cpu clock= 1.01E-01 peak memory=     343 mb
+ init: end setup matrix, cpu clock= 1.02E-01 peak memory=     343 mb
+ dcop: begin dcop, cpu clock= 1.03E-01
+ dcop: end dcop, cpu clock= 1.04E-01 peak memory=     343 mb tot_iter=      11
  output: xnor_in_wn.mt0
- sweep: tran tran0    begin, stop_t=  1.00E-06 #sweeps=**** cpu clock= 9.12E-02
- tran: time= 1.0000E-07 tot_iter=    6469 conv_iter=    2900 cpu clock= 2.30E-01
- tran: time= 2.0000E-07 tot_iter=   12984 conv_iter=    5838 cpu clock= 3.18E-01
- tran: time= 3.0000E-07 tot_iter=   19387 conv_iter=    8716 cpu clock= 3.88E-01
- tran: time= 4.0000E-07 tot_iter=   25387 conv_iter=   11416 cpu clock= 4.50E-01
- tran: time= 5.0000E-07 tot_iter=   31494 conv_iter=   14185 cpu clock= 5.15E-01
- tran: time= 6.0000E-07 tot_iter=   37875 conv_iter=   17091 cpu clock= 5.84E-01
- tran: time= 7.0000E-07 tot_iter=   44055 conv_iter=   19921 cpu clock= 6.49E-01
- tran: time= 8.0000E-07 tot_iter=   50399 conv_iter=   22813 cpu clock= 7.17E-01
- tran: time= 9.0000E-07 tot_iter=   56759 conv_iter=   25712 cpu clock= 7.86E-01
- tran: time= 1.0000E-06 tot_iter=   63247 conv_iter=   28659 cpu clock= 8.56E-01
- sweep: tran tran0    end, cpu clock= 8.56E-01 peak memory=     344 mb
+ sweep: tran tran0    begin, stop_t=  5.00E-09 #sweeps=5001 cpu clock= 1.05E-01
+ tran: time= 5.0100E-10 tot_iter=      27 conv_iter=      12 cpu clock= 1.06E-01
+ tran: time= 1.0000E-09 tot_iter=      61 conv_iter=      27 cpu clock= 1.07E-01
+ tran: time= 1.5010E-09 tot_iter=      94 conv_iter=      42 cpu clock= 1.09E-01
+ tran: time= 2.0000E-09 tot_iter=     125 conv_iter=      56 cpu clock= 1.10E-01
+ tran: time= 2.5010E-09 tot_iter=     161 conv_iter=      72 cpu clock= 1.11E-01
+ tran: time= 3.0000E-09 tot_iter=     192 conv_iter=      86 cpu clock= 1.12E-01
+ tran: time= 3.5010E-09 tot_iter=     228 conv_iter=     102 cpu clock= 1.14E-01
+ tran: time= 4.0000E-09 tot_iter=     262 conv_iter=     117 cpu clock= 1.15E-01
+ tran: time= 4.5010E-09 tot_iter=     298 conv_iter=     133 cpu clock= 1.16E-01
+ tran: time= 5.0000E-09 tot_iter=     332 conv_iter=     148 cpu clock= 1.17E-01
+ sweep: tran tran0    end, cpu clock= 1.17E-01 peak memory=     343 mb
 >info:         ***** hspice job concluded
  lic: Release hspice token(s)
