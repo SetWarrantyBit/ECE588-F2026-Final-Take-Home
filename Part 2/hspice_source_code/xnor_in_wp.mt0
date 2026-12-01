@@ -1,4 +1,6 @@
 $DATA1 SOURCE='HSPICE' VERSION='P-2019.06-SP2-1 linux64' PARAM_COUNT=0
 .TITLE '.global vdd!'
- power            temper           alter#          
- -8.100e-07        2.500e+01       1               
+ power            v_init           v_end            dly             
+ temper           alter#          
+ -8.100e-07        9.000e-01        8.994e-01        5.020e-10      
+  2.500e+01       1               
