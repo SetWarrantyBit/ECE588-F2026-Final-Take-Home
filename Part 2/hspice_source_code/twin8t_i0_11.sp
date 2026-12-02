@@ -68,7 +68,7 @@ v_blb1 blb1 0 DC=0.90
 v_bl2 bl2 0 DC=0.90
 v_blb2 blb2 0 DC=0.90
 
-** input 0: rwl held off
+** rwl off
 v_rwl rwl 0 DC=0.00
 
 ** init conditions (11)

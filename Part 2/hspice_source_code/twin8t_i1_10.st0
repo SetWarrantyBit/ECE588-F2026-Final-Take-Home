@@ -1,0 +1,56 @@
+****** HSPICE -- P-2019.06-SP2-1 linux64 (Jan  2 2020) ******
+Input File: twin8t_i1_10.sp
+lic:
+lic: FLEXlm: SDK_12.3
+lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu
+lic: HOSTID: "b02628f73878"       PID:      202849
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 8.37E-02
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ad
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/behave
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/bjt
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/burr_brn
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/comlinear
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/dio
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/fet
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/lin_tech
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/pci
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/signet
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ti
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/tline
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option post
+ init: end read circuit files, cpu clock= 8.97E-02 peak memory=     342 mb
+ init: begin check errors, cpu clock= 8.97E-02
+ init: end check errors, cpu clock= 9.89E-02 peak memory=     343 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 9.89E-02
+       establish matrix -- done, cpu clock= 9.92E-02 peak memory=     343 mb
+       re-order matrix -- done, cpu clock= 9.98E-02 peak memory=     343 mb
+ init: end setup matrix, cpu clock= 1.00E-01 peak memory=     343 mb
+ dcop: begin dcop, cpu clock= 1.01E-01
+ dcop: end dcop, cpu clock= 1.03E-01 peak memory=     343 mb tot_iter=       9
+ output: twin8t_i1_10.mt0
+ sweep: tran tran0    begin, stop_t=  1.00E-09 #sweeps=1001 cpu clock= 1.03E-01
+ tran: time= 1.0500E-10 tot_iter=      12 conv_iter=       6 cpu clock= 1.05E-01
+ tran: time= 2.0578E-10 tot_iter=      55 conv_iter=      20 cpu clock= 1.09E-01
+ tran: time= 3.4692E-10 tot_iter=      61 conv_iter=      23 cpu clock= 1.09E-01
+ tran: time= 4.4692E-10 tot_iter=      65 conv_iter=      25 cpu clock= 1.09E-01
+ tran: time= 5.4692E-10 tot_iter=      69 conv_iter=      27 cpu clock= 1.09E-01
+ tran: time= 6.1000E-10 tot_iter=      73 conv_iter=      29 cpu clock= 1.10E-01
+ tran: time= 7.3527E-10 tot_iter=     108 conv_iter=      44 cpu clock= 1.13E-01
+ tran: time= 8.3527E-10 tot_iter=     112 conv_iter=      46 cpu clock= 1.13E-01
+ tran: time= 9.3527E-10 tot_iter=     116 conv_iter=      48 cpu clock= 1.13E-01
+ tran: time= 1.0000E-09 tot_iter=     120 conv_iter=      50 cpu clock= 1.13E-01
+ sweep: tran tran0    end, cpu clock= 1.13E-01 peak memory=     343 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

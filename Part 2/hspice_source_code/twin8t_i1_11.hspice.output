@@ -8,11 +8,11 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice twin8t_i1_11.
   this software is strictly prohibited.
   Input File: twin8t_i1_11.sp                                                   
   Command line options: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice twin8t_i1_11.sp
-  Start time: Wed Dec  2 03:31:06 2026
+  Start time: Wed Dec  2 03:42:55 2026
  lic:  
  lic: FLEXlm: SDK_12.3 
  lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu 
- lic: HOSTID: "b02628f73878"       PID:      197113 
+ lic: HOSTID: "b02628f73878"       PID:      202874 
  lic: Using FLEXlm license file: 
  lic: 27000@heinlein.ece.iit.edu 
  lic: Checkout 1 hspice 
@@ -612,7 +612,7 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice twin8t_i1_11.
  ******  Machine Information  ******
  CPU:
  model name	: Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz
- cpu MHz	: 999.902
+ cpu MHz	: 1033.886
   
  OS:
  Linux version 3.10.0-1160.119.1.el7.x86_64 (mockbuild@kbuilder.bsys.centos.org) (gcc version 4.8.5 20150623 (Red Hat 4.8.5-44) (GCC) ) #1 SMP Tue Jun 4 14:43:51 UTC 2024
@@ -648,11 +648,11 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice twin8t_i1_11.
   output             0.00
 
 
-           peak memory used        343.47 megabytes
-           total cpu time            0.03 seconds
+           peak memory used        343.48 megabytes
+           total cpu time            0.04 seconds
            total elapsed time        0.10 seconds
-           job started at     03:31:06 12/02/2026
-           job ended   at     03:31:06 12/02/2026
+           job started at     03:42:55 12/02/2026
+           job ended   at     03:42:55 12/02/2026
 
 >info:         ***** hspice job concluded
            job total runtime         0.10 seconds
