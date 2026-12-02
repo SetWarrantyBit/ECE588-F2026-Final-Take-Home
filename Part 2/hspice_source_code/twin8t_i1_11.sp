@@ -40,19 +40,15 @@ m7 xl xp qb vdd! PMOS_VTL L=50e-9 W=90e-9 AD=9.45e-15 AS=9.45e-15 PD=300e-9 PS=3
 .ends _sub0
 ** End of subcircuit definition.
 
-
-***** Twin-8T SRAM CIM cell (Si et al., JSSC 2020; Fig. 4 of exam) *****
-** Input IN = 1, weight W[1:0] = 11  (W[1] in M8T, W[0] in L8T)
-** RBL discharge is proportional to IN x (2*W[1] + W[0])
-** Each 8T = the given XNOR-SRAM bitcell (_sub0, unchanged, XNOR mode off)
-**          + a 2T read port (N2 gate RWL, N1 gate Q) from RBL to VSS
+** input 1, prestored weight 11
+** RBL discharge proportional to input*(2*W[1] + W[0])
 
 ** M8T
 xi0 bl1 blb1 wl 0 xn xp q1 qb1 _sub0
 ** L8T
 xi1 bl2 blb2 wl 0 xn xp q2 qb2 _sub0
 
-** Read ports: M8T = 2X (360n), L8T = 1X (180n)
+** RP
 mn2_m rbl rwl m_int 0 NMOS_VTL L=50e-9 W=360e-9 M=1
 mn1_m m_int q1 0 0 NMOS_VTL L=50e-9 W=360e-9 M=1
 mn2_l rbl rwl l_int 0 NMOS_VTL L=50e-9 W=180e-9 M=1
@@ -64,27 +60,24 @@ v0 vdd! 0 DC=.90
 v2 xn 0 DC=0.00
 v3 xp 0 DC=0.90
 
-** Memory mode idle: WL off, write bit lines held at VDD
-vwl wl 0 DC=0.00
-vbl1 bl1 0 DC=0.90
-vblb1 blb1 0 DC=0.90
-vbl2 bl2 0 DC=0.90
-vblb2 blb2 0 DC=0.90
+** idle, wl off
+v_wl wl 0 DC=0.00
 
-** Input on RWL (evaluate window 100 ps - 600 ps)
-vrwl rwl 0 PULSE 0 .90 100e-12 10e-12 10e-12 500e-12 2e-9
+v_bl1 bl1 0 DC=0.90
+v_blb1 blb1 0 DC=0.90
+v_bl2 bl2 0 DC=0.90
+v_blb2 blb2 0 DC=0.90
 
-** RBL precharge PMOS: on (PRE low) after evaluation, 650 ps - 960 ps
-mpre rbl pre vdd! vdd! PMOS_VTL L=50e-9 W=360e-9 M=1
-vpre pre 0 PULSE 0.90 0 650e-12 10e-12 10e-12 300e-12 2e-9
+** rwl active from 100n to 600n
+v_rwl rwl 0 PULSE 0 .90 100e-12 10e-12 10e-12 500e-12 2e-9
 
-** Stored weight
+** init conditions (11)
 .ic v(q1) = 0.90
 .ic v(qb1) = 0.00
 .ic v(q2) = 0.90
 .ic v(qb2) = 0.00
 
-** Read bit line, precharged to VDD
+** precharge rbl
 .ic v(rbl) = 0.90
 crbl rbl 0 1e-12
 
