@@ -1,3 +1,4 @@
+.
 .GLOBAL vdd!
 .TRAN 1e-12 1e-9 START=0.0
 .TEMP 25.0
