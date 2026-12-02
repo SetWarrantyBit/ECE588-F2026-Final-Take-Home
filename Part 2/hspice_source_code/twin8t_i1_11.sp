@@ -68,7 +68,7 @@ v_blb1 blb1 0 DC=0.90
 v_bl2 bl2 0 DC=0.90
 v_blb2 blb2 0 DC=0.90
 
-** rwl active from 100n to 600n
+** rwl active from 100p to 600p
 v_rwl rwl 0 PULSE 0 .90 100e-12 10e-12 10e-12 500e-12 2e-9
 
 ** init conditions (11)
