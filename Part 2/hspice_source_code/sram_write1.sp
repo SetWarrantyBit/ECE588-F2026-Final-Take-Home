@@ -40,14 +40,12 @@ m7 xl xp qb vdd! PMOS_VTL L=50e-9 W=90e-9 AD=9.45e-15 AS=9.45e-15 PD=300e-9 PS=3
 .ends _sub0
 ** End of subcircuit definition.
 
-
 xi0 bl blb wl xl xn xp q qb _sub0
 
-***** WRITE 1 *****
-** Cell starts at 0 (Q=0, QB=VDD). Write drivers hold BL=VDD, BLB=0.
-** When WL turns on, QB is pulled to 0 and the cell flips (Q rises).
-** XNOR mode off (XN=0, XP=VDD), so only the 6T path is active.
-** No extra 1 pF caps on Q/QB, so the cell can flip within the word-line pulse.
+** Write triggered by wl
+** data starts from 1 (q=gnd, qb=vdd)
+** bl precharged, blb discharged
+** q should charge and qb should discharge
 
 v0 vdd! 0 DC=.90
 ** Word line: on from 100 ps to 600 ps
@@ -55,19 +53,20 @@ v1 wl 0 PULSE 0 .90 100e-12 10e-12 10e-12 500e-12 2e-9
 v2 xn 0 DC=0.00
 v3 xp 0 DC=0.90
 
-** Write drivers
+** bl: data to be written
 v5 bl 0 DC=0.90
 v6 blb 0 DC=0.00
 
-** Old data = 0
+** previous data (0)
 .ic v(q) = 0.00
 .ic v(qb) = 0.90
 
-** XNOR line (unused here)
+** disable XNOR
 .ic v(xl) = 0.00
 c4 xl 0 1e-10
 
-** Write delay: WL at 50% -> Q rises through 50%
-.measure tran t_write TRIG v(wl) VAL=0.45 RISE=1 TARG v(q) VAL=0.45 RISE=1
+** wl initiates
+** 50% as reached desired value
+.measure tran dly TRIG v(wl) VAL=0.45 RISE=1 TARG v(q) VAL=0.45 RISE=1
 
 .END

@@ -1,0 +1,22 @@
+* "simulator" "HSPICE" 
+* "version" "P-2019.06-SP2-1 linux64"
+* "format" "HSP"
+* "rundate" "21:51:08 12/01/2026 "
+* "netlist" "sram_write0.sp "
+* "runtitle" "."
+* time =  0.000e+00       
+* temperature =  2.500e+01       
+*** BEGIN: Saved Operating Point ***                     
+.option 
++ gmindc= 1.000e-12       
+.nodeset
++ bl = 0.000e+00       
++ blb = 9.000e-01       
++ q = 9.000e-01       
++ qb = 3.630e-10       
++ vdd! = 9.000e-01       
++ wl = 0.000e+00       
++ xl = 1.399e-10       
++ xn = 0.000e+00       
++ xp = 9.000e-01       
+***   END: Saved Operating Point ***                     

@@ -43,24 +43,23 @@ m7 xl xp qb vdd! PMOS_VTL L=50e-9 W=90e-9 AD=9.45e-15 AS=9.45e-15 PD=300e-9 PS=3
 
 xi0 bl blb wl xl xn xp q qb _sub0
 
-***** READ 1 *****
-** Cell stores 1 (Q=VDD, QB=0). BL/BLB precharged to VDD, then floating.
-** When WL turns on, BLB discharges through T6/T3; BL stays high.
-** XNOR mode off (XN=0, XP=VDD), so only the 6T path is active.
+** read
+** bl and blb precharged, only blb should discharge to gnd
 
 v0 vdd! 0 DC=.90
-** Word line: on from 100 ps to 600 ps
+** wordline on from 100ps to 600ps
 v1 wl 0 PULSE 0 .90 100e-12 10e-12 10e-12 500e-12 2e-9
 v2 xn 0 DC=0.00
 v3 xp 0 DC=0.90
 
-** Stored data = 1
+** stored value (1)
 .ic v(q) = 0.90
 .ic v(qb) = 0.00
 
-** Bit lines precharged to VDD
+** precharge bitline for read
 .ic v(bl) = 0.90
 .ic v(blb) = 0.90
+
 c2 bl 0 1e-12
 c3 blb 0 1e-12
 
@@ -68,7 +67,8 @@ c3 blb 0 1e-12
 .ic v(xl) = 0.00
 c4 xl 0 1e-10
 
-** Bit-line differential at the end of the word-line pulse
-.measure tran dv_read FIND 'v(bl)-v(blb)' AT=600e-12
+** see which one drops or stays
+.measure tran v_bl FIND v(bl) AT=600e-12
+.measure tran v_blb FIND v(blb) AT=600e-12
 
 .END

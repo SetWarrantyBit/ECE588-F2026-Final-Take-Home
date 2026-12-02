@@ -1,0 +1,56 @@
+****** HSPICE -- P-2019.06-SP2-1 linux64 (Jan  2 2020) ******
+Input File: sram_write0.sp
+lic:
+lic: FLEXlm: SDK_12.3
+lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu
+lic: HOSTID: "b02628f73878"       PID:      40119
+lic: Using FLEXlm license file:
+lic: 27000@heinlein.ece.iit.edu
+lic: Checkout 1 hspice
+lic: License/Maintenance for hspice will expire on 18-apr-2028/2026.03
+lic: 1(in_use)/50(total) FLOATING license(s) on SERVER 27000@heinlein.ece.iit.edu
+lic:
+
+ init: begin read circuit files, cpu clock= 8.09E-02
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ad
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/behave
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/bjt
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/burr_brn
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/comlinear
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/dio
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/fet
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/lin_tech
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/pci
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/signet
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/ti
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/tline
+       option search = /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/parts/xilinx
+       option artist =     2.00
+       option ingold =     2.00
+       option parhier = local
+       option psf =     2.00
+       option post
+ init: end read circuit files, cpu clock= 8.58E-02 peak memory=     342 mb
+ init: begin check errors, cpu clock= 8.58E-02
+ init: end check errors, cpu clock= 9.32E-02 peak memory=     343 mb
+ init: begin setup matrix, pivot=     0 cpu clock= 9.32E-02
+       establish matrix -- done, cpu clock= 9.34E-02 peak memory=     343 mb
+       re-order matrix -- done, cpu clock= 9.37E-02 peak memory=     343 mb
+ init: end setup matrix, cpu clock= 9.41E-02 peak memory=     343 mb
+ dcop: begin dcop, cpu clock= 9.44E-02
+ dcop: end dcop, cpu clock= 9.53E-02 peak memory=     343 mb tot_iter=       4
+ output: sram_write0.mt0
+ sweep: tran tran0    begin, stop_t=  1.00E-09 #sweeps=1001 cpu clock= 9.57E-02
+ tran: time= 1.0500E-10 tot_iter=      12 conv_iter=       6 cpu clock= 9.64E-02
+ tran: time= 2.0611E-10 tot_iter=      56 conv_iter=      22 cpu clock= 9.84E-02
+ tran: time= 3.2869E-10 tot_iter=      62 conv_iter=      25 cpu clock= 9.87E-02
+ tran: time= 4.2869E-10 tot_iter=      66 conv_iter=      27 cpu clock= 9.88E-02
+ tran: time= 5.2869E-10 tot_iter=      70 conv_iter=      29 cpu clock= 9.89E-02
+ tran: time= 6.1000E-10 tot_iter=      74 conv_iter=      31 cpu clock= 9.89E-02
+ tran: time= 7.0901E-10 tot_iter=     107 conv_iter=      46 cpu clock= 1.00E-01
+ tran: time= 8.0076E-10 tot_iter=     111 conv_iter=      48 cpu clock= 1.01E-01
+ tran: time= 9.0076E-10 tot_iter=     115 conv_iter=      50 cpu clock= 1.01E-01
+ tran: time= 1.0000E-09 tot_iter=     119 conv_iter=      52 cpu clock= 1.01E-01
+ sweep: tran tran0    end, cpu clock= 1.01E-01 peak memory=     343 mb
+>info:         ***** hspice job concluded
+ lic: Release hspice token(s)

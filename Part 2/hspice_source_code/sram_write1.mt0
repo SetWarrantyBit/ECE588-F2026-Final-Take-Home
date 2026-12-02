@@ -1,0 +1,4 @@
+$DATA1 SOURCE='HSPICE' VERSION='P-2019.06-SP2-1 linux64' PARAM_COUNT=0
+.TITLE '.'
+ dly              temper           alter#          
+  1.187e-11        2.500e+01       1               
