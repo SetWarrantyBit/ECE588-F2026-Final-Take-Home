@@ -1,6 +1,6 @@
 $DATA1 SOURCE='HSPICE' VERSION='P-2019.06-SP2-1 linux64' PARAM_COUNT=0
 .TITLE '.'
  power            v_init           v_end            dly             
- temper           alter#          
+ dv               temper           alter#          
  -8.733e-06        9.000e-01        8.983e-01        4.848e-10      
-  2.500e+01       1               
+ -1.706e-03        2.500e+01       1               

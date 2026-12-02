@@ -8,11 +8,11 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_in_wn.sp
   this software is strictly prohibited.
   Input File: xnor_in_wn.sp                                                     
   Command line options: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_in_wn.sp
-  Start time: Tue Dec  1 20:35:34 2026
+  Start time: Wed Dec  2 01:04:52 2026
  lic:  
  lic: FLEXlm: SDK_12.3 
  lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu 
- lic: HOSTID: "b02628f73878"       PID:      2821 
+ lic: HOSTID: "b02628f73878"       PID:      129444 
  lic: Using FLEXlm license file: 
  lic: 27000@heinlein.ece.iit.edu 
  lic: Checkout 1 hspice 
@@ -614,6 +614,7 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_in_wn.sp
  v_init= 5.6211e-07
  v_end= 4.6963e-04
  dly= 4.6608e-10  targ= 4.6608e-10   trig= 0.0000e+00
+ dv= 4.6907e-04
 
           ***** job concluded
  ******  
@@ -624,7 +625,7 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_in_wn.sp
  ******  Machine Information  ******
  CPU:
  model name	: Intel(R) Xeon(R) Platinum 8260 CPU @ 2.40GHz
- cpu MHz	: 1093.945
+ cpu MHz	: 1000.488
   
  OS:
  Linux version 3.10.0-1160.119.1.el7.x86_64 (mockbuild@kbuilder.bsys.centos.org) (gcc version 4.8.5 20150623 (Red Hat 4.8.5-44) (GCC) ) #1 SMP Tue Jun 4 14:43:51 UTC 2024
@@ -663,8 +664,8 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_in_wn.sp
            peak memory used        343.48 megabytes
            total cpu time            0.03 seconds
            total elapsed time        0.10 seconds
-           job started at     20:35:34 12/01/2026
-           job ended   at     20:35:34 12/01/2026
+           job started at     01:04:52 12/02/2026
+           job ended   at     01:04:52 12/02/2026
 
 >info:         ***** hspice job concluded
            job total runtime         0.10 seconds

@@ -8,11 +8,11 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_i0_wp.sp
   this software is strictly prohibited.
   Input File: xnor_i0_wp.sp                                                     
   Command line options: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_i0_wp.sp
-  Start time: Tue Dec  1 20:35:34 2026
+  Start time: Wed Dec  2 01:04:52 2026
  lic:  
  lic: FLEXlm: SDK_12.3 
  lic: USER:   jkim                 HOSTNAME: nobel.ece.iit.edu 
- lic: HOSTID: "b02628f73878"       PID:      2797 
+ lic: HOSTID: "b02628f73878"       PID:      129422 
  lic: Using FLEXlm license file: 
  lic: 27000@heinlein.ece.iit.edu 
  lic: Checkout 1 hspice 
@@ -614,6 +614,7 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_i0_wp.sp
  v_init= 9.0000e-01
  v_end= 9.0000e-01
  dly= 5.0012e-10  targ= 5.0012e-10   trig= 0.0000e+00
+ dv=-6.2330e-08
 
           ***** job concluded
  ******  
@@ -654,21 +655,21 @@ Using: /apps/synopsys/hspice/P-2019.06-SP2-1/hspice/linux64/hspice xnor_i0_wp.sp
   analysis           time    # points   tot. iter  conv.iter
   op point           0.00           1          11
   transient          0.00        1001          86          40 rev=         2
-  readin             0.01
+  readin             0.02
   errchk             0.01
   setup              0.00
   output             0.00
 
 
-           peak memory used        343.48 megabytes
+           peak memory used        343.47 megabytes
            total cpu time            0.03 seconds
-           total elapsed time        0.09 seconds
-           job started at     20:35:34 12/01/2026
-           job ended   at     20:35:34 12/01/2026
+           total elapsed time        0.11 seconds
+           job started at     01:04:52 12/02/2026
+           job ended   at     01:04:52 12/02/2026
 
 >info:         ***** hspice job concluded
-           job total runtime         0.09 seconds
+           job total runtime         0.11 seconds
 
 
  lic: Release hspice token(s) 
- lic: total license checkout elapse time:        0.06(s)
+ lic: total license checkout elapse time:        0.07(s)
